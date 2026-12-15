@@ -104,7 +104,7 @@ These files provide support for running the API and dashboard using containers.
 
 ### 1. Dashboard
 
-https://github.com/tejuu-k/fraud-detection-system/blob/d51de7d5968562102dcb18efd2670056c1a033a8/dashboard.png
+![Dashboard](screenshots/dashboard.png)
 
 ### 2. Legitimate Transaction Prediction
 
